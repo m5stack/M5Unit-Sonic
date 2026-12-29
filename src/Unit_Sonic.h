@@ -20,7 +20,6 @@ class SONIC_I2C {
     TwoWire* _wire;
     uint8_t _scl;
     uint8_t _sda;
-    uint8_t _speed;
 
    public:
     void begin(TwoWire* wire = &Wire, uint8_t addr = 0x57, uint8_t sda = SDA,

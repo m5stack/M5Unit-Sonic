@@ -7,8 +7,7 @@ void SONIC_I2C::begin(TwoWire* wire, uint8_t addr, uint8_t sda, uint8_t scl,
     _addr  = addr;
     _sda   = sda;
     _scl   = scl;
-    _speed = speed;
-    _wire->begin((int)_sda, (int)_scl, (uint32_t)_speed);
+    _wire->begin((int)_sda, (int)_scl, speed);
 }
 
 /*! @brief Get distance data. */
